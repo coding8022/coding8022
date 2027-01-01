@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/coding8022">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=2500&pause=900&color=39D353&center=true&vCenter=true&width=650&height=90&lines=MD+SAHIL;Vibe Coder;Web+Developer" alt="Animated name: MD SAHIL"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=2500&pause=900&color=39D353&center=true&vCenter=true&width=650&height=90&lines=MD+SAHIL;Vibe+Coder;Web+Developer" alt="Animated name: MD SAHIL"/>
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:07140b,50:073b20,100:00c853&height=130&section=header&fontSize=1&fontColor=ffffff" width="100%" />
