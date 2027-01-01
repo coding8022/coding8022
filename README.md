@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/coding8022">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=2500&pause=900&color=39D353&center=true&vCenter=true&width=650&height=90&lines=MD+SAHIL;Vibe+Coder;Web+Developer" alt="Animated name: MD SAHIL"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=2500&pause=900&color=39D353&center=true&vCenter=true&width=650&height=90&lines=MD+SAHIL;Web+Developer" alt="Animated name: MD SAHIL"/>
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:07140b,50:073b20,100:00c853&height=130&section=header&fontSize=1&fontColor=ffffff" width="100%" />
@@ -70,3 +70,38 @@ Hey! I'm **Md Sahil**, a Class 10 student who enjoys learning programming and bu
 **Keep learning. Keep building. Keep growing.**
 
 </div>
+
+
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate snake animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: coding8022
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=39d353
+
+      - name: Publish animation to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
