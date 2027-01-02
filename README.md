@@ -70,3 +70,30 @@ Hey! I'm **Md Sahil**, a Class 10 student who enjoys learning programming and bu
 **Keep learning. Keep building. Keep growing.**
 
 </div>
+
+---
+
+<h2 align="center">⚡ My Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
+</p>
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=coding8022&show_icons=true&theme=dark" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coding8022&theme=dark" width="49%" />
+</div>
+
+---
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/coding8022/coding8022/output/github-snake-dark.svg" width="100%" />
+</p>
+
+<h3 align="center">✨ Keep Learning, Keep Building!</h3>
