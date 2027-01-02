@@ -97,3 +97,7 @@ Hey! I'm **Md Sahil**, a Class 10 student who enjoys learning programming and bu
 </p>
 
 <h3 align="center">✨ Keep Learning, Keep Building!</h3>
+
+<p align="center">
+  <img src="./md-sahil-pixel-name.gif" width="100%">
+</p>
